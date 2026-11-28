@@ -1,7 +1,5 @@
 # Copyright 2021 Camptocamp SA
-# Copyright 2026 Open2S (<https://www.open2s.com>)
 # @author: Simone Orsi <simone.orsi@camptocamp.com>
-# @author: Danilo Moya <danilo.moya@open2s.com.ec>
 # License LGPL-3.0 or later (http://www.gnu.org/licenses/lgpl).
 
 import logging

@@ -174,7 +174,6 @@ Authors
 -------
 
 * Camptocamp
-* Open2S
 
 Contributors
 ------------
